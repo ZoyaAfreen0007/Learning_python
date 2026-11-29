@@ -783,6 +783,21 @@ result = tuple(    (product, sales - expenses)
 print(result)
 
 
+'''Calculate the profit margin for each product
+data = (    ("Laptop", 50000, 10000),  
+            ("Mobile", 40000, 8000),  
+            ("Tablet", 30000, 9000)   )'''
+
+
+data = (    ("Laptop", 50000, 10000),    ("Mobile", 40000, 8000),    ("Tablet", 30000, 9000))
+for product, sales, profit in data: 
+    margin = (profit / sales) * 100 
+    print(f"{product}: {margin:.1f}%")
+
+
+
+
+
 
 
 
