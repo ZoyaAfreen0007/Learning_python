@@ -808,7 +808,27 @@ for i in range(1, len(sales)):
         print(current_month[0],"Sales declined by", decline )
 
 
+'''Create a complete sales performance summary
+This is the most challenging question.
 
+Given the following data:
+sales = (    ("Laptop", 50000, 10000),    ("Mobile", 40000, 5000),    ("Tablet", 30000, 9000),    ("Printer", 20000, 2000),    ("Monitor", 25000, 3000))
+
+'''
+
+sales = (("Laptop", 50000, 10000),("Mobile", 40000, 5000), ("Tablet", 30000, 9000), ("Printer", 20000, 2000),("Monitor", 25000, 3000))
+total_sales = sum(item[1] for item in sales)
+total_profit = sum(item[2] for item in sales)
+average_sales = total_sales / len(sales)
+most_profitable = max(sales, key=lambda x: x[2])
+least_profitable = min(sales, key=lambda x: x[2])
+profit_margin = (total_profit / total_sales) * 100
+print("Total Sales:", total_sales)
+print("Total Profit:", total_profit)
+print("Average Sales:", average_sales)
+print("Most Profitable Product:", most_profitable[0])
+print("Lowest Profitable Product:", least_profitable[0])
+print("Overall Profit Margin:", round(profit_margin, 2), "%")
 
 
 
