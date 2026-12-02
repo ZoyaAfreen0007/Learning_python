@@ -832,7 +832,17 @@ print("Overall Profit Margin:", round(profit_margin, 2), "%")
 
 
 
+'''Identify months where sales declined
+Given monthly sales, identify months in which sales decreased compared with the previous month.
+sales = (    ("January", 50000),    ("February", 60000),    ("March", 45000),    ("April", 70000),    ("May", 55000),    ("June", 40000))'''
 
+sales = (    ("January", 50000),    ("February", 60000),    ("March", 45000),    ("April", 70000),    ("May", 55000),    ("June", 40000))
+for i in range(1, len(sales)):   
+    previous_month = sales[i - 1] 
+    current_month = sales[i]   
+if current_month[1] < previous_month[1]:    
+    decline = previous_month[1] - current_month[1]        
+print( current_month[0], "Sales declined by", decline )
 
 
 
