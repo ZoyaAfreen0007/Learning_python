@@ -453,6 +453,21 @@ else:
 
 
 
+'''Find the student with the highest marks.
+Given the following dictionary, find the student who scored the highest marks without using the max() function.
+students = {    "Aman": 78,    "Riya": 92,    "Karan": 85,    "Zoya": 96,    "Rahul": 88}'''
+
+
+
+Solution:
+highest = 0
+topper = ""
+for name, marks in students.items():   
+    if marks > highest:       
+        highest = marks      
+        topper = name
+        print("Topper:", topper)
+        print("Marks:", highest)
 
 
 
