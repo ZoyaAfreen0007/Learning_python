@@ -474,6 +474,19 @@ for name, marks in students.items():
 
 
 
+'''Merge two dictionaries and add common values.
+If a key exists in both dictionaries, add their values instead of overwriting them.'''
+d1 = {"a": 10, "b": 20, "c": 30}
+d2 = {"b": 15, "c": 25, "d": 40}
+
+
+
+result = d1.copy()
+for key, value in d2.items():  
+result[key] = result.get(key, 0) + value
+print(result)
+
+
 
 
 
