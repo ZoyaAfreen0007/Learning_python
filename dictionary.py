@@ -488,6 +488,19 @@ print(result)
 
 
 
+'''Remove all keys having values below 50.'''
+
+data = {"A": 75,    
+        "B": 30,
+        "C": 90, 
+        "D": 45,
+        "E": 60 }
+result = {}
+for key, value in data.items(): 
+    if value >= 50:
+    result[key] = value
+print(result)
+
 
 
 
