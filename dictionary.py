@@ -502,6 +502,17 @@ for key, value in data.items():
 print(result)
 
 
+'''. Reverse a dictionary.
+Convert the keys into values and values into keys.'''
+
+data = {    "Python": 1,    "Java": 2,    "C++": 3}
+result = {}
+for key, value in data.items(): 
+    result[value] = key
+print(result)
+
+
+
 
 
 
