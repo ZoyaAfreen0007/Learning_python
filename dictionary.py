@@ -511,6 +511,17 @@ for key, value in data.items():
     result[value] = key
 print(result)
 
+'''Find duplicate values in a dictionary.'''
+
+data = {    "A": 100,    "B": 200,    "C": 100,    "D": 300,    "E": 200}
+values = list(data.values())
+duplicates = {}
+for value in values:
+    if values.count(value) > 1:    
+        duplicates[value] = values.count(value)
+        print(duplicates)
+
+
 
 
 
