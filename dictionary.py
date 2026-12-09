@@ -530,6 +530,14 @@ for char in text:
     frequency[char] = frequency.get(char, 0) + 1
     print(frequency)
 
+'''Sort a dictionary according to its values in descending order.'''
+
+scores = {    "Aman": 78,    "Riya": 95,    "Karan": 82,    "Zoya": 99}
+
+sorted_data = dict(    sorted(scores.items(), key=lambda x: x[1], reverse=True))
+print(sorted_data)
+
+
 
 
 
