@@ -538,6 +538,14 @@ sorted_data = dict(    sorted(scores.items(), key=lambda x: x[1], reverse=True))
 print(sorted_data)
 
 
+'''Group students according to their marks.'''
+
+students = {    "Aman": 85,    "Riya": 90,    "Karan": 85,    "Zoya": 90,    "Rahul": 75}
+result = {}
+for name, marks in students.items():   
+    result.setdefault(marks, []).append(name)
+    print(result)
+
 
 
 
