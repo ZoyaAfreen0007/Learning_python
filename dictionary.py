@@ -547,7 +547,18 @@ for name, marks in students.items():
     print(result)
 
 
+'''Find the intersection of two dictionaries.
+Find keys that exist in both dictionaries and retain only those having equal values.'''
 
+
+d1 = {"a": 10, "b": 20, "c": 30}
+d2 = {"a": 10, "b": 25, "c": 30, "d": 40}
+
+result = {}
+for key in d1:  
+    if key in d2 and d1[key] == d2[key]:    
+        result[key] = d1[key]
+print(result)
 
 
 
