@@ -561,6 +561,41 @@ for key in d1:
 print(result)
 
 
+'''Find the second-highest value in a dictionary without using max().'''
+
+
+data = { "A": 45, "B": 89, "C": 76,"D": 95,"E": 89}
+
+unique_values = list(set(data.values()))
+unique_values.sort(reverse=True)
+second_highest = unique_values[1]
+print(second_highest)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
