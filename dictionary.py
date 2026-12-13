@@ -573,6 +573,13 @@ print(second_highest)
 
 
 
+'''Create a dictionary from two lists using zip().'''
+
+names = ["Aman", "Riya", "Zoya", "Rahul"]
+marks = [78, 89, 95, 82]
+result = dict(zip(names, marks))
+print(result)
+
 
 
 
