@@ -581,7 +581,23 @@ result = dict(zip(names, marks))
 print(result)
 
 
+'''Find the employee with the highest salary in each department.'''
+employees = {    "Aman": {"department": "IT", "salary": 50000},  
+                 "Riya": {"department": "HR", "salary": 45000},   
+                 "Zoya": {"department": "IT", "salary": 75000},
+                 "Rahul": {"department": "HR", "salary": 60000},    
+                 "Karan": {"department": "Finance", "salary": 55000}
+            }
 
+result = {}
+for name, details in employees.items():   
+    dept = details["department"] 
+    salary = details["salary"]    
+        if dept not in result or salary > result[dept]["salary"]: 
+            result[dept] = { "employee": name, "salary": salary} 
+    print(result)
+
+.
 
 
 
