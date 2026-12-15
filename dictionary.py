@@ -597,7 +597,28 @@ for name, details in employees.items():
             result[dept] = { "employee": name, "salary": salary} 
     print(result)
 
-.
+'''Flatten a nested dictionary.
+Convert:
+data = {"student":{"name": "Zoya", "marks": {"Python": 95, "SQL": 90}}}
+Into:
+{"student_name": "Zoya","student_marks_Python": 95,"student_marks_SQL": 90}'''
+
+
+
+def flatten(dictionary, prefix=""):  
+result = {}    
+for key, value in dictionary.items():  
+    new_key = prefix + "_" + key  if prefix else key     
+
+if isinstance(value, dict):      
+    result.update(flatten(value, new_key))    
+else:          
+result[new_key] = value   
+return result
+
+data = {"student": {"name": "Zoya", "marks": {"Python": 95, "SQL": 90 }}}
+print(flatten(data))
+
 
 
 
