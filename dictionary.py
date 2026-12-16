@@ -621,6 +621,23 @@ print(flatten(data))
 
 
 
+'''Find the common elements and their frequencies in two lists using dictionaries.'''
+list1 = [1, 2, 2, 3, 4, 4, 4]
+list2 = [2, 2, 3, 4, 4, 5]
+
+
+freq1 = {}
+freq2 = {}
+for num in list1:  
+    freq1[num] = freq1.get(num, 0) + 1
+for num in list2:   
+    freq2[num] = freq2.get(num, 0) + 1
+result = {}
+for num in freq1: 
+    if num in freq2:   
+        result[num] = min(freq1[num], freq2[num])
+        print(result)
+
 
 
 
