@@ -640,7 +640,22 @@ for num in freq1:
 
 
 
+'''Remove duplicate dictionaries from a list.'''
 
+data = [ {"name": "Aman", "age": 22},  
+         {"name": "Riya", "age": 23},  
+         {"name": "Aman", "age": 22}, 
+         {"name": "Zoya", "age": 24}  ]
+
+
+result = []
+seen = set()
+for item in data: 
+    key = tuple(sorted(item.items()))
+if key not in seen:   
+    seen.add(key)    
+result.append(item)
+print(result)
 
 
 
