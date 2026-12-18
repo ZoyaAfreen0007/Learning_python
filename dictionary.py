@@ -658,6 +658,23 @@ result.append(item)
 print(result)
 
 
+'''Find the top three students based on marks.
+Do not use max().'''
+students = {    "Aman": 78, 
+                "Riya": 95, 
+                "Zoya": 99,  
+                "Rahul": 88,   
+                "Karan": 92,   
+                "Neha": 85       }
+
+
+
+sorted_students = sorted( students.items(), key=lambda x: x[1],reverse=True)
+    for name, marks in sorted_students[:3]:  
+        print(name, marks)
+
+
+
 
 
 
