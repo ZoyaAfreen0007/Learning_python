@@ -673,6 +673,29 @@ sorted_students = sorted( students.items(), key=lambda x: x[1],reverse=True)
     for name, marks in sorted_students[:3]:  
         print(name, marks)
 
+'''Implement a simple inventory management system.
+inventory = {    "Laptop": 10,    "Mouse": 25,    "Keyboard": 15}
+
+
+Perform these operations:
+1. Add 5 laptops.
+2. Sell 10 mice.
+3. Add 20 keyboards.
+4. Remove products whose stock becomes zero.'''
+
+inventory = {    "Laptop": 10,   
+                 "Mouse": 25,  
+                 "Keyboard": 15}
+
+inventory["Laptop"] += 5
+inventory["Mouse"] -= 10
+inventory["Keyboard"] += 20
+inventory = { item: stock   
+              for item, stock in inventory.items()   
+              if stock > 0  }
+print(inventory)
+
+
 
 
 
