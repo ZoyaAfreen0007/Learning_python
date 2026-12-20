@@ -695,6 +695,22 @@ inventory = { item: stock
               if stock > 0  }
 print(inventory)
 
+'''Find the most frequently occurring word in a paragraph.'''
+text = "python is easy python is powerful python is popular"
+
+
+frequency = {}
+words = text.split()
+for word in words:  
+    frequency[word] = frequency.get(word, 0) + 1
+    most_common = ""
+    highest = 0
+    for word, count in frequency.items():  
+        if count > highest:      
+            highest = count    
+            most_common = word
+            print("Most common word:", most_common)
+            print("Frequency:", highest)
 
 
 
