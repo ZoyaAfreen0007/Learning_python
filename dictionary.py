@@ -712,6 +712,24 @@ for word in words:
             print("Most common word:", most_common)
             print("Frequency:", highest)
 
+'''Compare two nested dictionaries and identify changed values.'''
+old_data = {    "Aman": {"age": 22, "salary": 30000},  
+                "Riya": {"age": 23, "salary": 40000}   }
+new_data = {    "Aman": {"age": 22, "salary": 35000},  
+                "Riya": {"age": 24, "salary": 40000}   }
+
+
+
+changes = {}
+for person in old_data: 
+    for key in old_data[person]:    
+        old_value = old_data[person][key]    
+        new_value = new_data[person][key]      
+        if old_value != new_value:    
+            if person not in changes:       
+                changes[person] = {}        
+                changes[person][key] = (old_value, new_value)
+                print(changes)
 
 
 
