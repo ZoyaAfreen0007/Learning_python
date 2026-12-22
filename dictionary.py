@@ -731,8 +731,35 @@ for person in old_data:
                 changes[person][key] = (old_value, new_value)
                 print(changes)
 
+'''Build a student result management system.
+This is your final challenge.
+
+Given:
+students = {    "Aman": {        "Python": 85,        "SQL": 90,        "Excel": 75    }, 
+                "Riya": {        "Python": 95,        "SQL": 88,        "Excel": 92    }, 
+                "Zoya": {        "Python": 98,        "SQL": 96,        "Excel": 94    },
+                "Rahul": {        "Python": 65,        "SQL": 70,        "Excel": 80   } }
 
 
+Perform the following:
+1. Calculate the total marks of each student.
+2. Calculate their average marks.
+3. Identify the topper.
+4. Identify students whose average is above 85.
+5. Find the highest-scoring student in each subject.'''
+
+
+students = {    "Aman": {"Python": 85, "SQL": 90, "Excel": 75},  
+                "Riya": {"Python": 95, "SQL": 88, "Excel": 92},  
+                "Zoya": {"Python": 98, "SQL": 96, "Excel": 94},  
+                "Rahul": {"Python": 65, "SQL": 70, "Excel": 80}}
+result = {}
+for name, subjects in students.items():  
+    total = sum(subjects.values())  
+    average = total / len(subjects) 
+    result[name] = { "total": total, "average": average    }
+    print("Student Results:")
+    print(result)
 
 
 
