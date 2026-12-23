@@ -1001,6 +1001,15 @@ else:
     print("a is not a proper subset of b")
 
 
+'''Remove duplicate elements
+Given a list containing duplicate numbers, convert it into a set and display only unique elements.
+numbers = [10, 20, 10, 30, 40, 20, 50, 30]'''
+
+
+
+numbers = [10, 20, 10, 30, 40, 20, 50, 30]
+unique = set(numbers)
+print(unique)
 
 
 
