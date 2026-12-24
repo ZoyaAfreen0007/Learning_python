@@ -1012,7 +1012,14 @@ unique = set(numbers)
 print(unique)
 
 
+'''Add multiple elements
+Create a set of programming languages. Add one language using add() and three languages using update().'''
 
+
+languages = {"Python", "Java"}
+languages.add("C++")
+languages.update(["JavaScript", "SQL", "Go"])
+print(languages)
 
 
 
