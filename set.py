@@ -1021,6 +1021,14 @@ languages.add("C++")
 languages.update(["JavaScript", "SQL", "Go"])
 print(languages)
 
+'''Remove elements safely
+Given a set, remove 30 using remove() and attempt to remove 100 using discard().'''
+
+
+numbers = {10, 20, 30, 40, 50}
+numbers.remove(30)
+numbers.discard(100)
+print(numbers)
 
 
 
