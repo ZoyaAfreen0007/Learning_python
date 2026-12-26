@@ -1031,6 +1031,19 @@ numbers.discard(100)
 print(numbers)
 
 
+'''Find the number of unique elements
+Find how many unique characters exist in a given string.
+
+Input:
+word = "programming"
+'''
+
+word = "programming"
+unique_characters = set(word)
+print(unique_characters)
+print(len(unique_characters))
+
+
 
 
 
